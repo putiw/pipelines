@@ -1,0 +1,13 @@
+{
+  "descriptions": [
+    {
+      "datatype": "anat",
+      "suffix": "T1w",
+      "criteria": {
+        "Modality": "MR",
+        "SeriesDescription": "T1 MPRAGE Sag 1mm (IR)",
+        "ProtocolName": "T1 MPRAGE Sag 1mm (IR)"
+      }
+    }
+  ]
+}
